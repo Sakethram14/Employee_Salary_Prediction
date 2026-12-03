@@ -43,21 +43,16 @@ This project was developed as part of the **IBM SkillsBuild – Edunet Foundatio
 
 The application collects the following information:
 
-  -----------------------------------------------------------------------
-  Category                            Attributes
-  ----------------------------------- -----------------------------------
-  Professional background             Years of experience, education
-                                      level, age, certifications,
-                                      previous companies
+  ## Input Attributes
 
-  Role and organization               Job role, location, department,
-                                      technology stack
+The application collects the following information:
 
-  Work and performance                Performance rating, working hours,
-                                      leaves taken, remote-work status
-
-  Employment details                  Gender, employment type
-  -----------------------------------------------------------------------
+| Category | Attributes |
+| --- | --- |
+| Professional background | Years of experience, education level, age, certifications, previous companies |
+| Role and organization | Job role, location, department, technology stack |
+| Work and performance | Performance rating, working hours, leaves taken, remote-work status |
+| Employment details | Gender, employment type |
 
 ## Machine Learning Workflow
 
