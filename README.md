@@ -1,11 +1,18 @@
-# Employee Salary Prediction
+# 💼 Employee Salary Prediction
 
 A machine learning application that estimates an employee's salary from
 professional, educational, role-related, and work-related attributes.
 The project combines a model-training workflow in Jupyter Notebook with
 an interactive **Streamlit** interface for generating salary estimates.
 
-## Overview
+## 📌 Overview
+
+## 🚀 Live Demo
+
+Try the deployed Streamlit application:
+
+🌐 **[Employee Salary Prediction – Live App](https://employeesalaryml.streamlit.app/)**
+
 
 The application accepts employee details through a web interface,
 applies the same feature-engineering and preprocessing steps used during
@@ -19,11 +26,11 @@ The prediction is displayed as an estimated salary in Indian Rupees (₹).
 > verified market compensation or used as the sole basis for employment
 > or compensation decisions.
 
-## Internship Context
+## 🎓 Internship Context
 
 This project was developed as part of the **IBM SkillsBuild – Edunet Foundation Virtual Internship Program in Artificial Intelligence and Machine Learning**. It provided an opportunity to apply machine learning concepts to an end-to-end regression use case, from data preprocessing and model development to deploying an interactive prediction application.
 
-## Features
+## ✨ Features
 
 -   Interactive Streamlit interface with grouped employee input fields.
 -   Salary estimation using a pre-trained Random Forest regression
@@ -39,11 +46,7 @@ This project was developed as part of the **IBM SkillsBuild – Edunet Foundatio
 -   A Jupyter Notebook containing data preprocessing, model training,
     hyperparameter search, and evaluation workflows.
 
-## Input Attributes
-
-The application collects the following information:
-
-  ## Input Attributes
+## 🧾 Input Attributes
 
 The application collects the following information:
 
@@ -54,7 +57,7 @@ The application collects the following information:
 | Work and performance | Performance rating, working hours, leaves taken, remote-work status |
 | Employment details | Gender, employment type |
 
-## Machine Learning Workflow
+## 🤖 Machine Learning Workflow
 
 The training notebook implements the following workflow:
 
@@ -82,7 +85,7 @@ The training notebook implements the following workflow:
 The notebook uses `GridSearchCV` with K-Fold cross-validation for
 hyperparameter search on selected tree-based models.
 
-## Application Architecture
+## 🏗️ Application Architecture
 
 ``` text
 Employee details
@@ -130,7 +133,7 @@ Keeping the training feature columns and scaler available is important:
 inference inputs must use the same encoded feature schema and
 preprocessing transformation expected by the trained model.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 -   **Language:** Python
 -   **Data processing:** Pandas, NumPy
@@ -142,7 +145,7 @@ preprocessing transformation expected by the trained model.
 -   **Model serialization:** Joblib
 -   **Development environment:** Jupyter Notebook / Google Colab
 
-## Repository Structure
+## 📂 Repository Structure
 
 ``` text
 Employee_Salary_Prediction/
@@ -162,7 +165,7 @@ Employee_Salary_Prediction/
 └── README.md                        # Project documentation
 ```
 
-## Getting Started
+## ⚙️ Getting Started
 
 ### 1. Clone the repository
 
@@ -211,7 +214,7 @@ your browser to use the application.
 4.  Click **Calculate Salary Prediction**.
 5.  View the estimated salary displayed in Indian Rupees.
 
-## Running the Training Notebook
+## 📓 Running the Training Notebook
 
 To inspect or rerun the model-development workflow:
 
@@ -226,7 +229,7 @@ To inspect or rerun the model-development workflow:
 The Streamlit application uses the committed `.pkl` artifacts;
 retraining the models is not required just to run the application.
 
-## Important Implementation Details
+## 🔍 Important Implementation Details
 
 -   The application creates the engineered features from the values
     entered by the user.
@@ -241,7 +244,7 @@ retraining the models is not required just to run the application.
     regenerate and replace the corresponding model and preprocessing
     artifacts together.
 
-## Limitations
+## ⚠️ Limitations
 
 -   Predictions depend on the coverage, quality, and representativeness
     of the available dataset.
@@ -252,12 +255,12 @@ retraining the models is not required just to run the application.
 -   The repository does not establish that the model has been validated
     for real-world compensation decisions.
 
-## License
+## 📄 License
 
 This project is distributed under the license included in the
 [`LICENSE`](LICENSE) file.
 
-## Author
+## 👨‍💻 Author
 
 **Saketh Ram**
 
